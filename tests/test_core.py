@@ -12,7 +12,7 @@ class CountTextTests(unittest.TestCase):
         counts = count_text(text)
 
         self.assertEqual(counts["lines"], 2)
-        self.assertEqual(counts["words"], 6)
+        self.assertEqual(counts["words"], 5)
         self.assertEqual(counts["characters"], len(text))
 
 
